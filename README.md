@@ -760,3 +760,4 @@ Ready to start? 🎉 Browse the list and explore the exciting breakthroughs shap
 | 668 | Gemma 4 Technical Report (2026-07-02) | [Link](https://arxiv.org/abs/2607.02770) |
 | 669 | Kimi K3: Open Frontier Intelligence (2026-07-27) | [Link](https://arxiv.org/abs/2607.24653) |
 | 670 | Large Language Model Deployment on Resource-Constrained Edge Devices: A Practitioner's Survey (2026-02-01) | [Link](https://ieeexplore.ieee.org/document/11393769/)
+| 671 | Tail-Likelihood Reinforcement Learning (2026-09-02) | [Link](https://arxiv.org/abs/2609.02987) |
